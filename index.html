@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Call Remainder Note</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <main>
+      <div id="form-container">
+        <form id="noteform">
+          <h1>New Note</h1>
+          <h3>Image Url</h3>
+          <input type="text" placeholder="https://example.com/photo.jpg" />
+
+          <h3>Full Name</h3>
+          <input required type="text" placeholder="Enter full name" />
+
+          <h3>Location</h3>
+          <input required type="text" placeholder="Enter home town" />
+
+          <h3>Purpose</h3>
+          <input
+            required
+            maxlength="30"
+            type="text"
+            placeholder="eg:- Quick Appointment Note"
+          />
+
+          <h3>Category</h3>
+          <div id="Category">
+            <label>
+              <input
+                required
+                type="radio"
+                name="category"
+                ,
+                value="Emergency"
+              />Emergency
+            </label>
+
+            <label>
+              <input
+                required
+                type="radio"
+                name="category"
+                value="Important"
+              />Important
+            </label>
+            <label>
+              <input
+                required
+                type="radio"
+                name="category"
+                value="Urgent"
+              />Urgent
+            </label>
+            <label>
+              <input required type="radio" name="category" value="No Rush" />No
+              Rush
+            </label>
+          </div>
+
+          <div id="form-btn">
+            <button id="Submit-btn" type="submit">Create Note</button>
+            <button id="Close-btn" type="button">Close</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="app-container">
+        <div id="left-icons">
+          <button id="display-form"><i class="ri-add-line"></i></button>
+          <button id="upBtn"><i class="ri-arrow-up-line"></i></button>
+          <button id="downBtn"><i class="ri-arrow-down-line"></i></button>
+        </div>
+        <div id="note-stack">
+            
+        </div>
+        <div id="right-icons">
+          <div id="colorperfer1"><button id="colorperfer11">E</button></div>
+          <div id="colorperfer2"><button id="colorperfer12">I</button></div>
+          <div id="colorperfer3"><button id="colorperfer13">U</button></div>
+          <div id="colorperfer4"><button id="colorperfer14">NR</button></div>
+          <div id="colorperfer5"><button id="colorperfer15">AL</button></div>
+        </div>
+        <div id="overlay"></div>
+        <div id="showcase"></div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
